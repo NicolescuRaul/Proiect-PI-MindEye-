@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.mindeye.HelloController">
+    <top>
+        <ToolBar>
+            <Button text="New" onAction="#newProject"/>
+            <Button text="Open" onAction="#openProject"/>
+            <Button text="Save" onAction="#saveProject"/>
+            <Separator/>
+            <Button text="Rectangle" onAction="#addRectangle"/>
+            <Button text="Circle" onAction="#addCircle"/>
+        </ToolBar>
+    </top>
+    <left>
+        <VBox spacing="10" style="-fx-padding: 10;">
+            <Label text="Culoare"/>
+            <ColorPicker fx:id="colorPicker" onAction="#changeColor"/>
+        </VBox>
+    </left>
+    <center>
+        <Pane fx:id="surface" style="-fx-background-color: white;"/>
+    </center>
+</BorderPane>
